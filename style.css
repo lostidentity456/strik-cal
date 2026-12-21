@@ -109,14 +109,29 @@ h2 { margin: 0 0 8px; font-size: 28px; }
 h3 { margin: 6px 0 4px; font-size: 21px; }
 p { margin: 0; }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
-  align-items: start;
+.shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 4px solid #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 0 rgba(59, 40, 80, 0.2);
 }
-.grid .card { margin-bottom: 0; }
-.grid h2 { font-size: 23px; }
+.hero-shot {
+  max-width: 940px;
+  margin: 0 auto 28px;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 28px;
+  align-items: center;
+}
+.feature p { font-size: 18px; }
+@media (max-width: 720px) {
+  .feature { grid-template-columns: 1fr; }
+}
 
 ol, ul { margin: 0; padding-left: 24px; font-size: 17px; }
 li { margin: 4px 0; }
